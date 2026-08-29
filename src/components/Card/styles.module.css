@@ -1,0 +1,53 @@
+.container {
+    background-color: #ffffe8;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    width: 80%;
+    margin: 30px auto;
+    padding: 25px;
+}
+
+.poster {
+    width: 100px;
+    height: 135px;
+    object-fit: cover;
+    border: 3px solid black;
+    box-shadow: 5px 8px 10px rgba(0, 0, 0, 0.3);
+}
+
+.content {
+    flex: 1;
+}
+
+.title {
+    color: #760a0a;
+    font-size: 18px;
+    margin: 0 0 15px;
+}
+
+.description {
+    color: #222;
+    font-size: 11px;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.quantity {
+    color: #222;
+    font-size: 11px;
+}
+
+.button {
+    background-color: #7a0606;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 7px 10px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #333;
+}

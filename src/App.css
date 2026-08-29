@@ -1,0 +1,13 @@
+body {
+    margin: 0;
+    background-color: #fdcdcd;
+    font-family: Century Gothic, sans-serif;
+}
+
+.app {
+    width: 700px;
+    max-width: 90%;
+    margin: 30px auto;
+    padding: 10px;
+    background-color: #fc766f;
+}
